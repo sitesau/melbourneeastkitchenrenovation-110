@@ -1,0 +1,22 @@
+{
+  "wheel_id": 971,
+  "structure": "umbrella",
+  "slug": "melbourneeastkitchenrenovation-110",
+  "project": "kitchen-renovations-eastern-melbourne-faq-44cdd08d19d826857509f",
+  "parent_t1_ref": "melbourneeastkitchenrenovation-154",
+  "node_role": "feeder",
+  "money_target": "melbourneeastkitchenrenovation.com.au",
+  "primary_kw": "kitchen renovations eastern melbourne faq",
+  "intended_url": "https://aumedia.neocities.org/kitchen-renovations-eastern-melbourne-faq-44cdd08d19d826857509f/",
+  "tier": "T2",
+  "writeback_nonce": "3ee86523d8236d68",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/melbourneeastkitchenrenovation-154/",
+      "anchor": "the related resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
